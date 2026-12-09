@@ -1,0 +1,41 @@
+package com.clearflow.tankcare.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Palette — derived directly from ClearFlow oklch tokens in src/styles.css
+val CreamBackground = Color(0xFFFCF9EE)      // oklch(0.98 0.014 98)
+val ForestInk = Color(0xFF12261E)            // oklch(0.23 0.035 164)
+val CardCream = Color(0xFFFFFEF7)            // oklch(0.997 0.008 98)
+val ForestPrimary = Color(0xFF16613E)        // oklch(0.42 0.11 155)
+val OnForestPrimary = Color(0xFFFCF9F0)      // oklch(0.98 0.01 98)
+val AquaSecondary = Color(0xFFCFE8EC)        // oklch(0.92 0.04 197)
+val OnAquaSecondary = Color(0xFF113026)      // oklch(0.27 0.06 168)
+val SoftMintSurface = Color(0xFFE8F2E9)      // oklch(0.95 0.025 145)
+val CoolWaterSurface = Color(0xFFE1EFF2)     // oklch(0.94 0.032 197)
+val MutedForest = Color(0xFF4F695E)          // oklch(0.49 0.035 159)
+val AmberAccent = Color(0xFFDEA23D)          // oklch(0.77 0.13 78)
+val OnAmberAccent = Color(0xFF2C1F0C)        // oklch(0.24 0.04 73)
+val DestructiveRed = Color(0xFFC63A2B)       // oklch(0.55 0.19 27)
+val OnDestructiveRed = Color(0xFFFCF9F0)     // oklch(0.98 0.01 98)
+val BorderLineLight = Color(0xFFCAD9D1)      // oklch(0.86 0.032 153)
+val HeroScrimLight = Color(0x8A0A1B14)       // oklch(0.14 0.035 160 / 0.54)
+val HeroForeground = Color(0xFFFAF7EC)       // oklch(0.98 0.012 97)
+val ContactCardLight = Color(0xFF135034)     // color-mix(primary 82%, foreground)
+
+// Dark Palette — derived from .dark oklch tokens in src/styles.css
+val DarkBackground = Color(0xFF0D1D17)       // oklch(0.19 0.028 163)
+val DarkForeground = Color(0xFFF3EFE2)       // oklch(0.95 0.015 98)
+val DarkCard = Color(0xFF13261F)             // oklch(0.23 0.032 163)
+val DarkPrimary = Color(0xFF5CB482)          // oklch(0.68 0.12 154)
+val DarkOnPrimary = Color(0xFF0A1914)        // oklch(0.17 0.032 163)
+val DarkSecondary = Color(0xFF213B3F)        // oklch(0.31 0.045 195)
+val DarkOnSecondary = Color(0xFFE1EFF2)      // oklch(0.93 0.02 197)
+val DarkSurfaceSoft = Color(0xFF162922)      // oklch(0.24 0.03 160)
+val DarkSurfaceCool = Color(0xFF1A3134)      // oklch(0.27 0.04 192)
+val DarkMutedForeground = Color(0xFF9EB5AA)  // oklch(0.73 0.035 155)
+val DarkAccent = Color(0xFFE0A540)           // oklch(0.78 0.13 78)
+val DarkOnAccent = Color(0xFF231807)         // oklch(0.2 0.035 75)
+val DarkDestructive = Color(0xFFE06455)      // oklch(0.66 0.17 25)
+val DarkBorderLine = Color(0xFF334C41)       // oklch(0.38 0.035 158)
+val DarkHeroScrim = Color(0x9E081510)        // oklch(0.12 0.035 160 / 0.62)
+val DarkContactCard = Color(0xFF144B32)

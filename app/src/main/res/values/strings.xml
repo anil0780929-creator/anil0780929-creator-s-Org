@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClearFlow</string>
+    <string name="brand_name">ClearFlow</string>
+    <string name="brand_descriptor">TANK CARE</string>
+    <string name="topbar_tagline">Water &amp; septic tank care</string>
+    <string name="contact_phone_display">+91 63006 02502</string>
+    <string name="contact_phone_uri">tel:+916300602502</string>
+    <string name="whatsapp_quote_uri">https://wa.me/916300602502?text=Hello%20ClearFlow%20Tank%20Care%2C%20I%20would%20like%20to%20request%20a%20quote.</string>
+    <string name="hero_eyebrow">WATER &amp; SEPTIC TANK CARE</string>
+    <string name="hero_title_line1">Cleaner tanks.</string>
+    <string name="hero_title_line2">Better every day.</string>
+    <string name="hero_description">Water tank cleaning and septic tank care for homes, apartments, and businesses.</string>
+    <string name="hero_note">Thoughtful care for the tanks your property depends on.</string>
+    <string name="hero_image_cd">Technician carefully rinsing a rooftop water storage tank</string>
+    <string name="cta_request_quote">Request a quote</string>
+    <string name="cta_explore_services">Explore services</string>
+    <string name="cta_get_quote">Get a quote</string>
+    <string name="services_eyebrow">WHAT WE DO</string>
+    <string name="services_title">Essential care, made simple.</string>
+    <string name="services_aside">Water tank cleaning, septic services, and specialist care for properties and facilities.</string>
+    <string name="process_eyebrow">A CLEAR NEXT STEP</string>
+    <string name="process_title">From question to plan.</string>
+    <string name="process_subtitle">Start with a conversation about your tank and property.</string>
+    <string name="approach_eyebrow">OUR APPROACH</string>
+    <string name="approach_title">Good service starts with listening.</string>
+    <string name="approach_body">Every property is different. We begin with the tank type, how it is used, and what you need help with—then make the next step clear.</string>
+    <string name="faqs_eyebrow">GOOD TO KNOW</string>
+    <string name="faqs_title">A few helpful answers.</string>
+    <string name="faqs_intro">Have a question that isn\'t here? Get in touch and tell us what you need.</string>
+    <string name="contact_eyebrow">LET\'S GET STARTED</string>
+    <string name="contact_title">Let\'s talk tank care.</string>
+    <string name="contact_body">Tell us what your property needs. We\'ll help you find the right next step.</string>
+    <string name="contact_call_whatsapp_label">CALL OR WHATSAPP</string>
+    <string name="contact_details_note">Water tank cleaning · Septic tank services</string>
+    <string name="action_call">Call</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="form_title">Request a Quote</string>
+    <string name="form_subtitle">Fill in your details and we\'ll get back to you within 24 hours.</string>
+    <string name="form_submit">Submit Request</string>
+    <string name="form_submitting">Submitting…</string>
+    <string name="form_success">Request submitted! We\'ll contact you soon.</string>
+    <string name="footer_tagline">Water &amp; septic tank care for homes and businesses.</string>
+    <string name="footer_copyright">© ClearFlow Tank Care</string>
+</resources>
